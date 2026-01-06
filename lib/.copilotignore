@@ -1,0 +1,18 @@
+# Flutter / Dart
+build/
+.dart_tool/
+
+# Dependencies
+node_modules/
+
+# Git internals
+.git/
+
+# Logs & generated files
+*.log
+*.lock
+
+# OS / editor noise
+.DS_Store
+.idea/
+.vscode/
